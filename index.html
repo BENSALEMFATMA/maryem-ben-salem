@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Maryem Ben Salem, contrôle qualité agroalimentaire</title>
+    <meta name="description" content="Portfolio de Maryem Ben Salem, technicienne supérieure en contrôle qualité dans les industries agroalimentaires, à Tunis." />
+    <meta property="og:title" content="Maryem Ben Salem" />
+    <meta property="og:description" content="Technicienne supérieure en contrôle qualité dans les industries agroalimentaires" />
+    <meta property="og:type" content="profile" />
+    <meta name="theme-color" content="#211C2B" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <script>
+      (function () {
+        var d = document.documentElement, t, l
+        try { t = localStorage.getItem('theme'); l = localStorage.getItem('lang') } catch (e) {}
+        if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+        if (l !== 'fr' && l !== 'en') l = /^fr/i.test(navigator.language || '') ? 'fr' : 'en'
+        d.dataset.theme = t
+        d.lang = l
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
