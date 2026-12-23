@@ -26,6 +26,7 @@ export const ui = {
   viewCv: t('Voir le CV', 'View CV'),
   downloadCv: t('Télécharger le CV', 'Download CV'),
   cvNote: t('PDF, en français', 'PDF, in French'),
+  visitSite: t('Visiter le site', 'Visit the website'),
   newTab: t('nouvel onglet', 'new tab'),
   bookHint: t('Chaque livre ouvre une partie de son parcours.', 'Each book opens a part of her work.'),
   books: t('Livres sur le bureau', 'Books on the desk'),
@@ -102,7 +103,7 @@ export const skills: { name: T; detail?: T; used?: ProjectId[] }[] = [
 ]
 
 export const projectsTitle = t('Projets', 'Projects')
-export const featured: { id: ProjectId; title: T; org: T; date: T; kind: T; steps: { h: T; p: T }[] }[] = [
+export const featured: { id: ProjectId; title: T; org: T; date: T; kind: T; site?: string; steps: { h: T; p: T }[] }[] = [
   {
     id: 'hmpit',
     title: t("L'hygiène de la restauration hospitalière", 'Hygiene in hospital catering'),
@@ -120,8 +121,9 @@ export const featured: { id: ProjectId; title: T; org: T; date: T; kind: T; step
     id: 'ateeka',
     title: t("Une marque tunisienne d'habits traditionnels", 'A Tunisian brand of traditional clothing'),
     org: t('Ateeka Cheikh', 'Ateeka Cheikh'),
-    date: t('Freelance, à partir de 09/2023', 'Freelance, from 09/2023'),
-    kind: t('Cheffe de projet', 'Project manager'),
+    date: t('À partir de 09/2023', 'From 09/2023'),
+    kind: t('Cheffe de projet freelance', 'Freelance project manager'),
+    site: 'https://ateeka-cheikh.com/',
     steps: [
       { h: t('Partenariats', 'Partnerships'), p: t('Développement de partenariats avec des créateurs et des influenceurs.', 'Building partnerships with designers and influencers.') },
       { h: t('Production', 'Production'), p: t("Gestion de la production et de la chaîne d'approvisionnement.", 'Managing production and the supply chain.') },

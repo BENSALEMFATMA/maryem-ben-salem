@@ -98,6 +98,11 @@ export function Projects() {
               <h3 id={`t-${p.id}`}>{t(p.title)}</h3>
               <p className="org">{t(p.org)}</p>
               <p className="meta">{t(p.kind)}<br />{t(p.date)}</p>
+              {p.site && (
+                <a className="link mt-4" href={p.site} target="_blank" rel="noopener">
+                  {t(ui.visitSite)}<span className="sr-only"> {t(p.org)} ({t(ui.newTab)})</span>
+                </a>
+              )}
             </header>
             <Steps project={p} />
           </article>
